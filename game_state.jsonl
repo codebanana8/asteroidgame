@@ -1,2 +1,7 @@
-{"timestamp": "13:22:27.838", "elapsed_s": 1, "frame": 60, "screen_size": [1280, 720]}
-{"timestamp": "13:22:29.764", "elapsed_s": 3, "frame": 120, "screen_size": [1280, 720]}
+{"timestamp": "13:27:02.920", "elapsed_s": 1, "frame": 60, "screen_size": [1280, 720]}
+{"timestamp": "13:27:03.885", "elapsed_s": 1, "frame": 120, "screen_size": [1280, 720]}
+{"timestamp": "13:27:04.847", "elapsed_s": 2, "frame": 180, "screen_size": [1280, 720]}
+{"timestamp": "13:27:05.812", "elapsed_s": 3, "frame": 240, "screen_size": [1280, 720]}
+{"timestamp": "13:27:06.775", "elapsed_s": 4, "frame": 300, "screen_size": [1280, 720]}
+{"timestamp": "13:27:07.736", "elapsed_s": 5, "frame": 360, "screen_size": [1280, 720]}
+{"timestamp": "13:27:08.699", "elapsed_s": 6, "frame": 420, "screen_size": [1280, 720]}

@@ -15,7 +15,7 @@ def main():
                 return
         screen.fill("black")
         pygame.display.flip()
-        clock.tick(60)
+
         dt = clock.tick(60) / 1000
 
     print(f"Starting Asteroids with pygame version: {pygame.__version__}")
