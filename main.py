@@ -36,7 +36,7 @@ def main():
             drawing.draw(screen)
         updatable.update(dt)
         for objects in asteroids:
-            if collides_with(player) == True:
+            if CircleShape.collides_with(objects,player) == True:
                 log_event("player_hit")
                 print("Game Over!")
                 sys.exit()
