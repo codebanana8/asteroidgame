@@ -6,6 +6,7 @@ from constants import *
 from circleshape import *
 from asteroid import *
 from asteroidfield import *
+from shot import *
 
 
 
@@ -20,11 +21,14 @@ def main():
     drawable = pygame.sprite.Group()
     asteroids = pygame.sprite.Group()
     asteroidfield = pygame.sprite.Group()
+    shots = pygame.sprite.Group()
     Player.containers = (updatable, drawable)
     Asteroid.containers = (asteroids, updatable, drawable)
     AsteroidField.containers = (updatable)
+    Shot.containers = (shots, updatable, drawable)
     player = Player(x,y)
     asteroid_field = AsteroidField()
+
     #game loop
     while True:
         log_state()
@@ -40,6 +44,13 @@ def main():
                 log_event("player_hit")
                 print("Game Over!")
                 sys.exit()
+        for objects in asteroids:
+            for shot in shots:
+                if CircleShape.collides_with(objects,shot) == True:
+                    log_event("asteroid_shot")
+                    objects.kill()
+                    shot.kill()
+
         pygame.display.flip()
         dt = clock.tick(60) / 1000
 
