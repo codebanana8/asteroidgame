@@ -48,7 +48,7 @@ def main():
             for shot in shots:
                 if CircleShape.collides_with(objects,shot) == True:
                     log_event("asteroid_shot")
-                    objects.kill()
+                    objects.split()
                     shot.kill()
 
         pygame.display.flip()
